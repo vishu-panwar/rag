@@ -650,7 +650,7 @@ function initShowcase() {
     about: { title: `About ${BRAND.name}`, body: `<p>${BRAND.about}</p><p>Created by <strong>Vishu</strong></p>` },
     contact: { title: "Contact", body: `
       <p>Message Vishu for sizing, availability and orders.</p>
-      <a href="${whatsappUrl("Hi Vishu, I have a question about RAG.")}" target="_blank" rel="noopener">WhatsApp · ${BRAND.whatsappLabel} ↗</a>` }
+      <a href="${whatsappUrl("Hi Vishu! I saw your website and want to discuss building a project. Please share pricing details.")}" target="_blank" rel="noopener">WhatsApp · ${BRAND.whatsappLabel} ↗</a>` }
   };
   function openPanel(key, btn) {
     panelReturn = btn;
