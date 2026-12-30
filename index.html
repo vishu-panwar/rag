@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RAG — The Wardrobe</title>
+  <meta name="description" content="Explore The Wardrobe, RAG’s small-run streetwear collection. Created by Vishu.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="showcase">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <nav class="top-links" aria-label="Main navigation">
+      <a class="tiny-link top-collection" href="#collection">Collection</a>
+      <button class="tiny-link" data-panel="about" type="button">About</button>
+    </nav>
+    <a class="brand-logo" href="index.html" aria-label="Home"><img id="brandLogo" alt="" width="480" height="428"></a>
+    <div class="top-links">
+      <button class="tiny-link top-contact" data-panel="contact" type="button">Contact</button>
+      <a class="chat-link" data-whatsapp target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <!-- The wall + rail -->
+  <main>
+    <section class="stage" id="stage" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="label-dot"></span> RAG / The Wardrobe</p>
+        <h1 class="headline" id="headline"></h1>
+      </div>
+      <div class="rail-note"><span>01 / The Edit</span><span id="pieceCount"></span></div>
+      <div class="rail" aria-hidden="true"></div>
+      <div class="rack" id="rack" role="group" aria-label="Interactive garment rail"></div>
+      <div class="hero-actions">
+        <p class="caption" id="caption" aria-live="polite"></p>
+        <a class="pill" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a>
+      </div>
+
+    </section>
+    <section class="collection" id="collection" aria-labelledby="collectionTitle">
+      <div class="collection-heading">
+        <p class="eyebrow"><span class="label-dot"></span> RAG / Collection 01</p>
+        <h2 id="collectionTitle">The Wardrobe</h2>
+      </div>
+      <div class="collection-grid" id="collectionGrid"></div>
+    </section>
+  </main>
+
+  <!-- Product view -->
+  <section class="pv" id="pv" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+    <button class="tiny-link pv-close" id="pvClose" type="button">Close ✕</button>
+    <button class="arrow arrow-prev" id="pvPrev" type="button" aria-label="Previous product">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="arrow arrow-next" id="pvNext" type="button" aria-label="Next product">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <div class="pv-inner">
+      <div class="pv-figwrap" id="pvFigwrap">
+        <div class="pv-move" id="pvMove">
+          <div class="pv-swap" id="pvSwap">
+            <div class="pv-hang" id="pvHang">
+              <div class="pv-shadow" id="pvShadow"></div>
+              <div class="pv-flip" id="pvFlip"><div class="pv-layers" id="pvLayers"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="pv-tags" id="pvTags" role="group" aria-label="Colour"></div>
+      </div>
+
+      <div class="pv-info" id="pvInfo">
+        <h1 class="pv-title" id="pvTitle"></h1>
+        <div class="seg" role="group" aria-label="Side">
+          <button type="button" class="seg-btn" id="sideFront" aria-pressed="true">Front</button>
+          <button type="button" class="seg-btn" id="sideBack" aria-pressed="false">Back</button>
+        </div>
+        <a class="u-link" id="pvAvail" target="_blank" rel="noopener">See availability ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Contact overlay -->
+  <div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden>
+    <div class="panel-card">
+      <button class="tiny-link panel-close" id="panelClose" type="button">Close ✕</button>
+      <h2 class="panel-title" id="panelTitle"></h2>
+      <div class="panel-body" id="panelBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span>RAG / The Wardrobe</span>
+    <span>Created by <strong>Vishu</strong></span>
+    <a data-whatsapp target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

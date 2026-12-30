@@ -1,0 +1,10 @@
+{
+  "description": "A polished, professional app branded as Created by Vishu, featuring a direct WhatsApp contact link for quick and convenient customer inquiries.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
