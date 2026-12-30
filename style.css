@@ -72,9 +72,9 @@ a { color: inherit; }
   border-bottom: 1px solid var(--line);
   background: radial-gradient(ellipse at 50% 46%, #fcfaf6 0%, var(--bg) 53%, #e9e0d7 100%);
 }
-.hero-copy { position: relative; z-index: 3; text-align: left; padding: clamp(38px, 6.5vh, 84px) clamp(16px, 5vw, 76px) 0; pointer-events: none; }
+.hero-copy { position: relative; z-index: 3; text-align: center; padding: clamp(38px, 6.5vh, 84px) clamp(16px, 5vw, 76px) 0; pointer-events: none; }
 .eyebrow { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--accent); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
-.hero-copy .eyebrow { justify-content: flex-start; }
+.hero-copy .eyebrow { justify-content: center; }
 .label-dot { width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: currentColor; }
 .hero-deck { margin: 16px auto 0; font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 32ch; }
 
