@@ -1,7 +1,8 @@
 {
-  "description": "A polished, professional app branded as Created by Vishu, featuring a direct WhatsApp contact link for quick and convenient customer inquiries.",
+  "title": "Built by Vishu — We Build Websites & Apps",
+  "description": "We build stunning websites and apps. DM us on WhatsApp to discuss your project, pricing and timeline.",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,
