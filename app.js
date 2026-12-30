@@ -179,7 +179,7 @@ function applyTheme() {
   const logo = $("#brandLogo");
   if (logo) { logo.src = assetUrl(BRAND.logo); logo.alt = BRAND.name; }
   document.querySelectorAll("[data-whatsapp]").forEach(link => {
-    link.href = whatsappUrl(`Hi ${BRAND.name}, I’d like to know more about The Wardrobe.`);
+    link.href = whatsappUrl("Hi Vishu! I'm interested in getting a website built for my project. Can you share pricing and timeline? Thanks!");
   });
 }
 
