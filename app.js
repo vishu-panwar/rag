@@ -72,7 +72,7 @@ const PRODUCTS = [
   {
     id: "jharokha-hoodie",
     title: "JHAROKHA PAISLEY HOODIE",
-    price: 380000,
+    price: 3800,
     ratio: 1095 / 1400,
     sideRatio: 0.341,
     availabilityUrl: "https://store.example.com/products/jharokha-hoodie",
@@ -87,7 +87,7 @@ const PRODUCTS = [
   {
     id: "faith-tank",
     title: "FAITH STAYED TANK TOP",
-    price: 150000,
+    price: 1500,
     ratio: 855 / 1400,
     sideRatio: 0.327,
     availabilityUrl: "https://store.example.com/products/faith-tank",
@@ -102,7 +102,7 @@ const PRODUCTS = [
   {
     id: "tapestry-biker",
     title: "TAPESTRY JUNGLE BIKER JACKET",
-    price: 450000,
+    price: 4500,
     ratio: 1075 / 1400,
     sideRatio: 0.333,
     availabilityUrl: "https://store.example.com/products/tapestry-biker",
@@ -117,7 +117,7 @@ const PRODUCTS = [
   {
     id: "spirit-tee",
     title: "SPIRIT OF THE FOREST TEE",
-    price: 180000,
+    price: 1800,
     ratio: 1133 / 1400,
     sideRatio: 0.357,
     availabilityUrl: "https://store.example.com/products/spirit-tee",
@@ -132,7 +132,7 @@ const PRODUCTS = [
   {
     id: "studded-harrington",
     title: "STUDDED SUEDE HARRINGTON",
-    price: 420000,
+    price: 4200,
     ratio: 1081 / 1400,
     sideRatio: 0.337,
     availabilityUrl: "https://store.example.com/products/studded-harrington",

@@ -72,14 +72,11 @@ a { color: inherit; }
   border-bottom: 1px solid var(--line);
   background: radial-gradient(ellipse at 50% 46%, #fcfaf6 0%, var(--bg) 53%, #e9e0d7 100%);
 }
-.hero-copy { position: relative; z-index: 3; text-align: center; padding: clamp(38px, 6.5vh, 84px) 16px 0; pointer-events: none; }
+.hero-copy { position: relative; z-index: 3; text-align: left; padding: clamp(38px, 6.5vh, 84px) clamp(16px, 5vw, 76px) 0; pointer-events: none; }
 .eyebrow { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--accent); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
-.hero-copy .eyebrow { justify-content: center; }
+.hero-copy .eyebrow { justify-content: flex-start; }
 .label-dot { width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: currentColor; }
 .hero-deck { margin: 16px auto 0; font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 32ch; }
-.rail-note { position: absolute; top: calc(var(--rail-y) - 58px); inset-inline: clamp(16px, 5vw, 76px); display: flex; justify-content: space-between; gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .1em; }
-.hero-credit { position: absolute; bottom: 0; inset-inline: 0; display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 42px; background: var(--ink); color: #fff8ef; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
-.hero-credit strong { color: #efb7b8; }
 
 .rack {
   position: absolute; left: 0; right: 0; z-index: 2;
@@ -295,18 +292,17 @@ body.pv-open .stage { opacity: .32; filter: blur(7px); pointer-events: none; }
 
 /* ------------------------------------------------------------------ mobile */
 @media (max-width: 720px) {
-  :root { --gh: clamp(150px, 28vh, min(250px, 48vw)); --ph: min(46vh, 520px, 74vw); --rail-y: 290px; }
+  :root { --gh: clamp(150px, 28vh, min(250px, 48vw)); --ph: min(46vh, 520px, 74vw); --rail-y: 260px; }
   .top-collection, .top-contact { display: none; }
-  .hero-copy { padding-top: 24px; text-align: left; padding-left: clamp(16px, 5vw, 32px); padding-right: clamp(16px, 5vw, 32px); }
-  .hero-copy .eyebrow { justify-content: flex-start; }
+  .hero-copy { padding-top: 20px; padding-left: 20px; padding-right: 20px; }
   .hero-deck { margin-top: 8px; }
   .pv-inner { padding-top: 56px; }
   .headline {
-    font-size: clamp(44px, 11.5vw, 64px);
+    font-size: clamp(40px, 10.5vw, 58px);
     line-height: 1.0;
     letter-spacing: -.03em;
     max-width: none;
-    margin-top: 10px;
+    margin-top: 8px;
   }
   .headline .hl-a,
   .headline .hl-b { display: block; }
@@ -418,3 +414,5 @@ body[data-page="store"] { background: var(--bg); }
   .face-front { transform: none; } .garment.is-front .face-side { transform: none; }
   .slide img { transition: none; }
 }
+
+.rail-note { position: absolute; top: calc(var(--rail-y) - 58px); inset-inline: clamp(16px, 5vw, 76px); display: flex; justify-content: space-between; gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .1em; }
